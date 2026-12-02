@@ -58,49 +58,49 @@ p {
 }
 
 .first {
-    bottom:135px;
+    bottom:485px;
     left:45px;
 }
 
 .passion {
-    bottom: 160px;
+    bottom: 510px;
     left:338px;
 }
 
 .passionn {
-    bottom:185px;
+    bottom:535px;
     left:561px;
 }
 
 .journals {
-    bottom:208px;
+    bottom:560px;
     left:811px;
 }
 
 .structure {
     position: relative;
-    bottom: 228px;
+    bottom: 584px;
     left: 1077px;
 }
 
 .screensaver {
-    bottom:273px;
+    bottom:630px;
     left:1325px;
 }
 
 .exercises {
-    bottom: 20px;
+    bottom: 345px;
     left: 48px;
 }
 
 .chronomorpher {
     position: relative;
-    top:70px;
+    bottom:300px;
     left:1460px;
 }
 
 .puzzle {
-    bottom:295px;
+    bottom:650px;
     left:1575px;
 }
 
@@ -113,6 +113,11 @@ p {
 }
 
 .exercise {
-    top:80px;
+    bottom:250px;
     left:0;
+}
+
+.final {
+    top:100px;
+    left:300px;
 }
